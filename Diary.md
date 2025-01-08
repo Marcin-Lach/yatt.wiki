@@ -1,0 +1,1 @@
+Log of days I've been working on the project and plan for the next day
