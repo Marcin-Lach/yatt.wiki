@@ -9,7 +9,7 @@ Solution initialization with projects
 Plan for today was to just get started, and that's exactly what I've done. Better to do 1 step every day, than few steps once a year.
 
 
-## 2025-01-09 (Thu)
+## 2025-01-09 (Thu) day0002
 
 - Added Rest API for Tasks - CRUD operations
 
@@ -18,20 +18,30 @@ Plan for today was to just get started, and that's exactly what I've done. Bette
 Not very productive day. Just added a simple CRUD API for Tasks aka WorkItems and test cases in .http file. Need to align the naming of things.
 
 
-## 2025-01-10 (Fri)
+## 2025-01-10 (Fri) day0003
+
+- Renamed types to avoid using "Task" since it is a wildly used .net type. Instead I'll call them WorkItems.
+- return list of WorkItems instead of dictionary
+
+### 2025-01-10 recap
+
+One very small step forwards. Renaming files and types in VS Code was easy.
+
+
+## 2025-01-11 (Sat)
 
 TODO:
-- Rename types to avoid using "Task" since it is a wildly used .net type. Instead I'll call them WorkItems.
 - improve Open API spec 
     - use TypedResults
     - use fluent API methods when defining endpoints
 - toggling the completeness of Task
 
-
-## 2025-01-11 (Sat)
+### 2025-01-11 recap
 
 
 ## 2025-01-12 (Sun)
+
+### 2025-01-12 recap
 
 
 
