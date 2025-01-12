@@ -44,14 +44,17 @@ Really quick one. Just added a MSBuild targets to create the OpenApi spec and st
 
 ## 2025-01-12 (Sun)
 
-TODO:
-- improve Open API spec 
+[PR #2](https://github.com/Marcin-Lach/yatt/pull/2)
+
+- improved Open API spec 
     - use TypedResults
     - use fluent API methods when defining endpoints
-- toggling the completeness of Task
-
 
 ### 2025-01-12 recap
+
+Got an OpenApi spec that has all the required information. Good end of the week.  
+
+![image](https://github.com/user-attachments/assets/4820b410-088e-424f-9ab2-f1e5731461d8)
 
 
 
